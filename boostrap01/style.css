@@ -1,0 +1,91 @@
+h1{
+
+    font-size: 80px;
+
+}
+
+header{
+
+    background: linear-gradient(transparent, black), url(./media/Immagine_cinema.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.navbar{
+
+    background-color: black;
+    height: 80px;
+    z-index: 99;
+
+}
+
+.link{
+
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+}
+
+.link:hover{
+
+    text-decoration: underline;
+
+}
+
+
+.image{
+
+    width: 200px;
+    
+    
+}
+
+/* .carousel-inner{
+
+    background-color: blue;
+
+} */
+
+.accordion_contenitore{
+
+    display: flex;
+    justify-content: center;
+
+}
+
+@media (min-width: 300px) and (max-width: 768px) {
+    
+    h1{
+        font-size: 30px;
+    }
+
+    .navbar{
+
+        background-color: grey;
+
+    }
+
+    .logo_blog{
+
+        font-size: 10px;
+        color: black;
+
+    }
+
+    .link{
+
+        font-size: 10px;
+        color: black;            
+
+    }
+
+    .link:hover{
+
+        text-decoration: underline;
+        text-decoration: black;
+
+    }
+
+}
